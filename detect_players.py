@@ -1,4 +1,6 @@
 """
+Developed on MacOS
+
 Rugby Player Detection Script
 This script processes images to detect rugby players using a pre-trained object detection model.
 """
