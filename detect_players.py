@@ -25,12 +25,12 @@ def process_rugby_video(INPUT_VIDEO_PATH, OUTPUT_VIDEO_PATH='detected_output.mp4
     print("\n1. Loading YOLOv8 model...")
     try:
         model = YOLO("yolov8n.pt")
-        print("Model loaded successfully.")
+        print("Model loaded successfully!")
     except:
-        print("Failed to load model")  # Using a pre-trained YOLOv8n model
+        print("Failed to load model")
     
 
-    # Open the input video
+    # open the input video
     print(f"\n2. Opening video: {INPUT_VIDEO_PATH}")
     cap = cv.VideoCapture(INPUT_VIDEO_PATH)
 
