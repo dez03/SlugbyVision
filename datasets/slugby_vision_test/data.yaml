@@ -1,0 +1,27 @@
+# SLUGBY VISION - Rugby Player Detection Dataset
+# Generated automatically by organize_dataset.py
+# 
+# This file tells YOLO where to find the training data
+# and what classes to expect.
+
+# Dataset root directory (absolute path)
+path: C:\Users\Aviel\OneDrive\Documents\projects\slugby-vision\SlugbyVision\datasets\slugby_vision_test
+
+# Relative paths from 'path' to train/val images
+train: images/train
+val: images/val
+
+# Class names (in order, starting from 0)
+# Our model only detects one class: 'player'
+names:
+  0: player
+
+# Number of classes
+nc: 1
+
+# Dataset statistics (for your reference):
+# Total samples: 22
+# Training samples: 17
+# Validation samples: 5
+# Split ratio: 80.0% train, 20.0% val
+# Random seed: 42
